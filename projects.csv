@@ -1,2 +1,4 @@
 group-path,group-name,project,url,last-commit-date,repo-size-in-bytes,attachments-size-in-bytes,is-archived,mr-count,github_org,github_repo,gh_repo_visibility
-"gitlab-group","gitlab-group","gitlab-project","https://gitlab.com/gitlab-group/gitlab-project","2026-08-14 09:06 AM","3851","0","False",0,gh-org,gh-repo,private
+"gl2gh-mig-group","gl2gh-mig-group","python-app","http://20.106.60.158/gl2gh-mig-group/python-app","<YYYY-MM-DD hh:mm AM/PM>","<bytes>","<bytes>","False",<count>,test-19-yash,python-app,private
+"gl2gh-mig-group","gl2gh-mig-group","calotracker","http://20.106.60.158/gl2gh-mig-group/calotracker","<YYYY-MM-DD hh:mm AM/PM>","<bytes>","<bytes>","False",<count>,test-19-yash,calotracker,private
+"gl2gh-mig-group","gl2gh-mig-group","storybook","http://20.106.60.158/gl2gh-mig-group/storybook","<YYYY-MM-DD hh:mm AM/PM>","<bytes>","<bytes>","False",<count>,test-19-yash,storybook,private
